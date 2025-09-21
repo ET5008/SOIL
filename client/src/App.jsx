@@ -17,17 +17,12 @@ function App() {
         <Hero />
         <Founders />
         <EventContainer>
-          <Events title="Event 1" description="Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse
-            debitis eaque ipsa velit inventore! Sint maxime illo, accusantium
-            eveniet optio nihil culpa, numquam perspiciatis, quae ad autem hic
-            similique animi. " />
-          <Events title="Event 2" description="Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse
-            debitis eaque ipsa velit inventore! Sint maxime illo, accusantium
-            eveniet optio nihil culpa, numquam perspiciatis, quae ad autem hic
-            similique animi. " />
-          <Events title="Event 3" description="Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse
-            debitis eaque ipsa velit inventore! Sint maxime illo, accusantium
-            eveniet optio nihil culpa, numquam perspiciatis, quae ad autem hic
+          <Events title="Garba" description={`, is a lively and colorful folk dance from the Indian state of Gujarat, traditionally performed during the festival of Navratri. Danced in circles with rhythmic clapping, twirling, and graceful steps, Garba celebrates community, joy, and devotion. Accompanied by vibrant music and traditional attire, it’s a dance that welcomes everyone to join in the energy and spirit of togetherness.
+`} />
+          <Events title="Diwali" description=", also known as the Festival of Lights, is one of the most celebrated holidays in India and around the world. It symbolizes the triumph of light over darkness and good over evil. Families and friends come together to light lamps, share sweets, enjoy festive meals, and watch dazzling fireworks. With its warmth, joy, and togetherness, Diwali is a celebration that welcomes everyone to join in the spirit of hope and renewal.
+
+ " />
+          <Events title="Holi" description=", the Festival of Colors, is a joyful celebration of spring, love, and new beginnings. Known for its bursts of vibrant colors, lively music, and playful spirit, Holi brings people together to dance, laugh, and share in the joy of community. With traditions of throwing colored powder, enjoying festive foods, and spreading happiness, Holi is a beautiful reminder of unity, renewal, and the triumph of positivity.
             similique animi. " />
         </EventContainer>
         <ImgList />
